@@ -1,4 +1,7 @@
-## web-common : 
+web-common
+===
+spring-web 의존성을 기반으로 구현되는 application에 필요한 공통 설정과 기능을 제공합니다.
+
 > package : io.fulflix.common.web
 
 ### config.YamlPropertySourceFactory
