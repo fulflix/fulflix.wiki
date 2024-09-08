@@ -2,8 +2,20 @@
 
 ## web-common : 
 > package : io.fulflix.common.web
-- config
+
+### config.YamlPropertySourceFactory
+>
   - YamlPropertySourceFactory : 복수개의 application properties가 정의된 application-*.yml import
+app-common 의존성이 추가되는 각 service-module은 entry-point에 아래와 같은 방법으로 app-common에 작성된 yml 기반의 공통 환경 설정을 주입할 수 있습니다.
+
+@PropertySources({
+    @PropertySource(
+        name = "{service}-app-properties",
+        value = "classpath:application-{service}.yml",
+        factory = YamlPropertySourceFactory.class
+    )
+})
+
 - exception
   - BusinessException : 시스템 전역에서 발생하는 예외의 일관된 형식으로 throw 
   - GlobalExceptionHandler : 
