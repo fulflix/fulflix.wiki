@@ -15,6 +15,17 @@ spring-web과 spring-jpa 의존성을 기반으로 구현되는 application에 �
 ### jpa
 > jpa를 사용하는 환경에서 공통적으로 사용되는 환경 설정 부
 
+
 Auditable 적용 가이드
 ```java
 ```
+
+### resources
+> application 구동 시 필요한 공통 환경 설정 부 
+- application.yml
+- logback
+
+## testJar
+> package : io.fulflix.common.app
+- base : presentation, application, persistence, domain 계층 TC 작성 시 공통적으로 적용되는 설정 모음
+- config : TC 구동에 필요한 환경 설정 모음
