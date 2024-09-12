@@ -23,4 +23,10 @@ spring:
           filters:
             - JwtAuthorizationFilter # 인증된 사용자의 요청만 라우팅하는 경우
 
+        - id: hub-app-authenticated
+          uri: lb://hub-app
+          predicates:
+            - Path=/hub/**, /hubs/**, /hub-route/**, /hub-routes/** # 복수개의 라우팅 정보 설정
+          filters:
+            - JwtAuthorizationFilter
 ```
