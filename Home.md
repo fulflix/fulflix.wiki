@@ -1,5 +1,3 @@
-fulflix common-modules
-=== 
 # 개발 가이드
 - ## [[Module 생성 및 설정]]
 - ## [[Feign Client 설정]]
