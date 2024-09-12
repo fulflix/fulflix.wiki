@@ -4,6 +4,7 @@ fulflix common-modules
 - ## [[Module 생성 및 설정]]
 - ## [[Feign Client 설정]]
 - ## [[Gateway Route 설정]]
+- ## [[인증된 사용자 정보 사용 가이드]]
 
 # 공통 모듈
 - ## [[공통 모듈 개요]]
