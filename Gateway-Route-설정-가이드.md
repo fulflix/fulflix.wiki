@@ -2,7 +2,7 @@
 GW를 통한 각 micro-service로의 라우팅 설정에 대한 가이드를 제시합니다.
 
 # GW routing 가이드
-- 경로 : gateway module -> src/main/resources/proterties/routing.yml
+- 경로 : gateway module -> `src/main/resources/proterties/routing.yml`
 
 ``` yml
 spring:
