@@ -98,15 +98,16 @@ import org.springframework.context.annotation.PropertySources;
 })
 @EnableFeignClients(basePackages = FEIGN_CLIENT_BASE_PACKAGE) // FeignClient 사용 시 추가
 @SpringBootApplication(scanBasePackages = BASE_PACKAGE)
-public class NewModuleApplication {
+public class NewModuleApp {
 
     public static void main(String[] args) {
-        SpringApplication.run(NewModuleApplication.class, args);
+        SpringApplication.run(NewModuleApp.class, args);
     }
 
 }
 ```
 - 공통 환경 설정 적용을 위한 entry-point 수정
+- 초기 모듈 생성 시 *Application으로 네이밍된 entiry-point은 Application 실행 파일을 나타냄으로 *App으로 축약하여 표현
 
 ---
 ## 실행 확인
