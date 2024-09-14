@@ -29,13 +29,13 @@
 
 ```groovy
 ext {
-    APP_COMMON_MODULE = ":app-common"
+    APP_CORE_MODULE = ":app-core"
 }
 
 dependencies {
-    implementation project(APP_COMMON_MODULE)
+    implementation project(APP_CORE_MODULE)
 
-    testImplementation project(path: APP_COMMON_MODULE, configuration: "archives")
+    testImplementation project(path: APP_CORE_MODULE, configuration: "archives")
     testRuntimeOnly("com.h2database:h2")
 }
 
