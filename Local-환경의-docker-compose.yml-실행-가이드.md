@@ -17,14 +17,14 @@ $ ./gradlew jibDockerBuild --parallel
 $ docker images | grep -e app -e gateway -e eureka
 ```
 
-## 3. 각 micro-service의 docker image를 확인 후, 아래 docker compose 실행 명령어를 이용해 micro-service를 구동합니다.
+## 3. 각 micro-service의 docker image 확인 후, 아래 docker compose 실행 명령어를 이용해 micro-service를 구동합니다.
 ```shell
 $ docker compose up -d
 ```
-### 실행 후, Docker desktop에서 docker compose에 명시된 container들이 정상적으로 실행되었는지 확인합니다.
+### 실행 후, Docker desktop을 통해 docker compose에 명시된 container들이 정상적으로 실행되었는지 확인합니다.
 ![image](https://github.com/user-attachments/assets/628a5d85-2397-42ed-8efb-3e0e70272326)
 
-## 4. 각 container가 정상적으로 실행되었다면, local eureka에 접속하여 micro-service 등록 여부를 확인합니다.
+## 4. 각 container가 정상적으로 실행되었다면, local eureka에 접속하여 micro-service의 등록 여부를 확인합니다.
 ![image](https://github.com/user-attachments/assets/632e4849-0da1-41ff-8a47-fb12bb71fa18)
 - [Local Eureka](http://localhost:8761)
 
