@@ -1,6 +1,6 @@
 # 개요
 ![인가](https://github.com/user-attachments/assets/e6b7131a-5322-46d2-8034-e7c39d271b34)
-GW를 통한 각 micro-service로의 라우팅 설정에 대한 가이드를 제시합니다.
+GW를 통한 인증/인가 및 각 micro-service로의 라우팅 설정에 대한 가이드를 제시합니다.
 
 
 # 요청별 허용 권한 설정 가이드
