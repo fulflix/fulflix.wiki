@@ -17,9 +17,14 @@ GW를 통한 각 micro-service로의 라우팅 설정에 대한 가이드를 제
             // TODO 권한 별 Endpoint 관리를 위한 Enum 정의
             .authorizeExchange(exchanges ->
                 exchanges
-                    .pathMatchers(POST, "/auth/**").permitAll() // `POST /auth` 이하 모든 요청을 허용
-                    .pathMatchers(GET, "/user/**").hasAnyAuthority(getAllRoles()) // `GET /user` 이하 모든 요청은 하나의 권한이라도 있는 경우 허용
-                    .pathMatchers(POST, "/user/**").hasAnyAuthority(MASTER_ADMIN.name()) // `POST /user` 이하 모든 요청은 MASTER_ADMIN 만 허용
+                    // `POST /auth` 이하 모든 요청을 허용
+                    .pathMatchers(POST, "/auth/**").permitAll() 
+
+                    // `GET /user` 이하 모든 요청은 하나의 권한이라도 있는 경우 허용
+                    .pathMatchers(GET, "/user/**").hasAnyAuthority(getAllRoles()) 
+
+                    // `POST /user` 이하 모든 요청은 MASTER_ADMIN 만 허용
+                    .pathMatchers(POST, "/user/**").hasAnyAuthority(MASTER_ADMIN.name()) 
 
                     .pathMatchers("/company/**").hasAnyAuthority(getAllRoles())
 
@@ -31,7 +36,8 @@ GW를 통한 각 micro-service로의 라우팅 설정에 대한 가이드를 제
                     .pathMatchers("/delivery/**").hasAnyAuthority(getAllRoles())
                     .pathMatchers("/delivery-route/**").hasAnyAuthority(getAllRoles())
 
-                    .anyExchange().authenticated() // 위 정책에 명시되지 않은 모든 요청은 인증을 필요로함
+                    // 위 정책에 명시되지 않은 모든 요청은 인증을 필요로함
+                    .anyExchange().authenticated() 
             )
             .securityContextRepository(securityContextRepository(jwtProperties))
             .build();
