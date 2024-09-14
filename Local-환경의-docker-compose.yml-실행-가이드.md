@@ -28,9 +28,9 @@ $ docker compose up -d
 ![image](https://github.com/user-attachments/assets/632e4849-0da1-41ff-8a47-fb12bb71fa18)
 - [Local Eureka](http://localhost:8761)
 
-## 5. auth-app, user-app을 제외한 나머지 micro-service는 intellij를 통해 구동합니다.
+## 5. auth-app, user-app을 제외한 나머지 micro-service는 Intellij를 통해 구동합니다.
 ![image](https://github.com/user-attachments/assets/30f6ddeb-ff01-4a28-aea3-ef671d38c9ec)
 
-## 6. intellij를 통해 나머지 micro-service 구동이 완료되면 local eureka에 전체 micro-service의 등록 여부를 확인합니다.
+## 6. Intellij를 통해 나머지 micro-service 구동이 완료되면 local eureka에 전체 micro-service의 등록 여부를 확인합니다.
 ![image](https://github.com/user-attachments/assets/df15cbde-088b-47b1-81b8-ca668e26be47)
 - [Local Eureka](http://localhost:8761)
