@@ -3,6 +3,7 @@
 - ## [[Feign Client 설정]]
 - ## [[Gateway Route 설정]]
 - ## [[인증된 사용자 정보 사용 가이드]]
+- ## [[Intellj http-client 사용 가이드]]
 
 # 공통 모듈
 - ## [[공통 모듈 개요]]
