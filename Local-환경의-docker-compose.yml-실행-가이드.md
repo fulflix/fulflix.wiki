@@ -2,6 +2,9 @@
 Local 환경에서 Jib을 이용한 Dockerizing과 Docker와 Docker Compose를 이용한 container 실행에 대한 가이드를 제시합니다.
 
 ---
+## 선행사항
+- [[Intellij Docker 설정]]
+
 ## 1. 전체 Application의 docker build를 진행합니다.
 ### 우측탭 Gradle에서 Tasks > jib > jibDockerBuild 더블 클릭
 ![image](https://github.com/user-attachments/assets/3cfbaa7d-00a1-473b-b3c4-ac9496dbdad4)
