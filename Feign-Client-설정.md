@@ -8,6 +8,7 @@ Fulfliix project에서 micro-service간 통신을 위해 필요한 Feign Client�
 ```
 
 2. `io.fulflix.global.client` 경로에 호출에 필요한 FeignClient를 구성합니다.
+
 ![image](https://github.com/user-attachments/assets/fc41e135-4f40-49d8-8fd7-7d48778cbb93)
 
 ```java
