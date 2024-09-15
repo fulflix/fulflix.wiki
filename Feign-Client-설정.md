@@ -8,9 +8,10 @@ Fulfliix project에서 micro-service간 통신을 위해 필요한 Feign Client�
 ```
 
 2. `io.fulflix.global.client` 경로에 호출에 필요한 FeignClient를 구성합니다.
-- 구성 시 configuration 옵션에 `FeignClientConfig.class`를 적용합니다.
+![image](https://github.com/user-attachments/assets/fc41e135-4f40-49d8-8fd7-7d48778cbb93)
+
 ```java
-@FeignClient(name = DELIVERY_APP_CLIENT, configuration = FeignClientConfig.class)
+@FeignClient(name = DELIVERY_APP_CLIENT, configuration = FeignClientConfig.class) // FeignClientConfig configuration 적용
 public interface DeliveryClient {
 
     String DELIVERY_APP_CLIENT = "delivery-app";
@@ -33,3 +34,4 @@ public interface DeliveryClient {
    
 }
 ```
+- 구성 시 configuration 옵션에 `FeignClientConfig.class`를 적용합니다.
