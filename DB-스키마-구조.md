@@ -1,1 +1,1 @@
-![fulflix-service-architecture-Page-2-DB 구조](https://github.com/user-attachments/assets/a0f28ca6-53d4-4149-a81f-a569d7fabb07)
+![fulflix-service-architecture-Page-2-DB 구조](https://github.com/user-attachments/assets/90cdcd93-2a10-4720-ae4d-6f98c085b8a6)
