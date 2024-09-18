@@ -1,5 +1,6 @@
 # 개요
 Swagger를 통해 각 micro-service가 제공하는 API 문서를 출력합니다.
+
 ![image](https://github.com/user-attachments/assets/60517747-675d-4330-a4a2-b810f37c3181)
 
 ## Swagger UI URL
