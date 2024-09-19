@@ -11,32 +11,42 @@ Project fulflix
 # ERD
 
 # 사용 기술
+
 ## 🧙개발 환경
 
-|분류|상세|
-| ---------- | :--------- |
-|IDE|IntelliJ|
-|Language|Java 17|
-|Framework|Spring Boot 3.3.3|
-|Repository|H2 In-memory, PostgreSQL 16.4|
-|Build Tool|Gradle 8.8|
-|DevOps - dev|EC2, ECR, ALB, ACM, RDS(PostreSQL), Docker(Jib), Gihub Actions|
+| 분류         | 상세                                       |
+|------------|:-----------------------------------------|
+| IDE        | IntelliJ                                 |
+| Language   | Java 17                                  |
+| Framework  | Spring Boot 3.3.3, Spring Cloud 2023.0.3 |
+| Repository | H2 In-memory, MySQL 8.0.35               |
+| Build Tool | Gradle 8.10                              |
 
 ## 👩‍💻상세 개발 환경
+
 ### Dependencies
+
 - Spring Web
 - Spring Validation
+- Spring Data JPA
 - Spring Security
-- Spring Data Jpa
-- Spring Data Redis
-- Spring Kafka
 - Spring Cloud Gateway
 - Spring Cloud Eureka
-- jjwt
+- Spring Cloud OpenFeign
+- Spring Boot Actuator
+- Spring Data Redis
+- Spring Kafka
+- Micrometer
+    - zipkin
+    - feign
+    - prometheus
+    - grafana
 - QueryDSL
-- Lombok
-- JUnit & Kotest
+- JJWT
 - Swagger
+- Lombok
+- JUnit & wireMock
+- JIB
 
 # 트러블 슈팅
 
