@@ -16,7 +16,7 @@ Project fulflix
 
 | 분류         | 상세                                       |
 |------------|:-----------------------------------------|
-| IDE        | IntelliJ                                 |
+| IDE        | IntelliJ, Datagrip                       |
 | Language   | Java 17                                  |
 | Framework  | Spring Boot 3.3.3, Spring Cloud 2023.0.3 |
 | Repository | H2 In-memory, MySQL 8.0.35               |
@@ -26,27 +26,24 @@ Project fulflix
 
 ### Dependencies
 
-- Spring Web
-- Spring Validation
-- Spring Data JPA
-- Spring Security
-- Spring Cloud Gateway
-- Spring Cloud Eureka
-- Spring Cloud OpenFeign
-- Spring Boot Actuator
-- Spring Data Redis
-- Spring Kafka
-- Micrometer
-    - zipkin
-    - feign
-    - prometheus
-    - grafana
-- QueryDSL
-- JJWT
-- Swagger
-- Lombok
-- JUnit & wireMock
-- JIB
+| Spring               | Data              | Cloud                  | Monitoring            | test           | ETC      |
+|----------------------|:------------------|:-----------------------|:----------------------|----------------|----------|
+| Spring Web           | Spring Data JPA   | Spring Cloud Gateway   | Micrometer Tracing    | JUnit          | Lombok   |
+| Spring Validation    | Spring Data Redis | Spring Cloud Eureka    | Micrometer Openfeign  | Testcontainers | JJWT     |
+| Spring Security      | Spring Kafka      | Spring Cloud OpenFeign | Micrometer Zipkin     | wireMock       | QueryDSL |
+| Spring Boot Actuator |                   |                        | Micrometer Prometheus |                | Swagger  |
+|                      |                   |                        |                       |                | JIB      |
+
+### Docker compose
+
+| Repository   | Monitoring    |
+|--------------|:--------------|
+| MySQL 8.0.35 | Zipkin        |
+| Redis 7.4    | prometheus    |
+| Kafka 3.3    | alert manager |
+|              | node exporter |
+|              | cadvisor      |
+|              | grafana       |
 
 # 트러블 슈팅
 
