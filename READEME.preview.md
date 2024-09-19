@@ -3,6 +3,17 @@ Project fulflix
 # 개요
 - 프로젝트 소개
 
+# 담당 역할
+- 수인
+- 예지
+- 용석
+
+# ERD
+
+# 사용 기술
+
+# 트러블 슈팅
+
 # 프로젝트 구현 사항
 ```kotlin
 Fulflix API Count Summary
