@@ -1,0 +1,83 @@
+Project fulflix
+===
+# 개요
+- 프로젝트 소개
+
+# 프로젝트 구현 사항
+```kotlin
+Fulflix API Count Summary
+==========================
+Module: [auth-app] - Total APIs: 4
+  ├── GET: 1
+  ├── POST: 3
+Module: [company-app] - Total APIs: 9
+  ├── GET: 6
+  ├── POST: 1
+  ├── PUT: 1
+  └── DELETE: 1
+Module: [delivery-app] - Total APIs: 13
+  ├── GET: 6
+  ├── POST: 3
+  ├── PUT: 2
+  └── DELETE: 2
+Module: [hub-app] - Total APIs: 15
+  ├── GET: 7
+  ├── POST: 4
+  ├── PUT: 2
+  └── DELETE: 2
+Module: [order-app] - Total APIs: 13
+  ├── GET: 6
+  ├── POST: 3
+  ├── PUT: 3
+  └── DELETE: 1
+Module: [product-app] - Total APIs: 11
+  ├── GET: 6
+  ├── POST: 1
+  ├── PUT: 3
+  └── DELETE: 1
+Module: [user-app] - Total APIs: 5
+  ├── GET: 4
+  ├── POST: 1
+==========================
+Overall API Count
+==========================
+Total APIs: 70
+  ├── GET: 36
+  ├── POST: 16
+  ├── PUT: 11
+  └── DELETE: 7
+==========================
+Implementation Rate: 94.59% of [70/74] designed APIs
+
+```
+
+# 프로젝트 구동
+
+## 선행 사항
+### - [Intellij Docker 설정](https://github.com/fulflix/fulflix/wiki/Intellij-Docker-%EC%84%A4%EC%A0%95)
+
+## 1. docker compose 실행
+
+```shell
+docker compose up -d
+```
+
+## 2. project build
+
+```shell
+./build.sh
+```
+
+## 3. project run
+
+```shell
+./deploy.sh
+```
+
+## 4. project exit
+
+```shell
+./stop.sh
+```
+
+---
