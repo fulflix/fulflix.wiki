@@ -59,23 +59,13 @@ Module: [auth-app] - Total APIs: 4
   ├── GET: 1
   ├── POST: 3
 Module: [company-app] - Total APIs: 9
-  ├── GET: 6
-  ├── POST: 1
-  ├── PUT: 1
-  └── DELETE: 1
-Module: [delivery-app] - Total APIs: 13
-  ├── GET: 6
-  ├── POST: 3
-  ├── PUT: 2
-  └── DELETE: 2
-Module: [hub-app] - Total APIs: 15
   ├── GET: 7
   ├── POST: 4
   ├── PUT: 2
   └── DELETE: 2
-Module: [order-app] - Total APIs: 13
-  ├── GET: 6
-  ├── POST: 3
+Module: [order-app] - Total APIs: 16
+  ├── GET: 7
+  ├── POST: 5
   ├── PUT: 3
   └── DELETE: 1
 Module: [product-app] - Total APIs: 11
@@ -89,13 +79,13 @@ Module: [user-app] - Total APIs: 5
 ==========================
 Overall API Count
 ==========================
-Total APIs: 70
-  ├── GET: 36
-  ├── POST: 16
+Total APIs: 73
+  ├── GET: 37
+  ├── POST: 18
   ├── PUT: 11
   └── DELETE: 7
 ==========================
-Implementation Rate: 94.59% of [70/74] designed APIs
+Implementation Rate: 98.65% of 74 designed APIs
 
 ```
 
