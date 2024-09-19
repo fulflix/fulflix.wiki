@@ -48,6 +48,8 @@ Project fulflix
 # 트러블 슈팅
 
 # 다이어그램
+## 시스템 아키텍쳐
+![zipkin-2024-9-20](https://github.com/user-attachments/assets/9388515f-4f3f-41e6-bb95-2f1fba3c0e51)
 
 # 구현 API 통계
 ```kotlin
