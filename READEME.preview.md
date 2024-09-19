@@ -11,6 +11,32 @@ Project fulflix
 # ERD
 
 # 사용 기술
+## 🧙개발 환경
+
+|분류|상세|
+| ---------- | :--------- |
+|IDE|IntelliJ|
+|Language|Java 17|
+|Framework|Spring Boot 3.3.3|
+|Repository|H2 In-memory, PostgreSQL 16.4|
+|Build Tool|Gradle 8.8|
+|DevOps - dev|EC2, ECR, ALB, ACM, RDS(PostreSQL), Docker(Jib), Gihub Actions|
+
+## 👩‍💻상세 개발 환경
+### Dependencies
+- Spring Web
+- Spring Validation
+- Spring Security
+- Spring Data Jpa
+- Spring Data Redis
+- Spring Kafka
+- Spring Cloud Gateway
+- Spring Cloud Eureka
+- jjwt
+- QueryDSL
+- Lombok
+- JUnit & Kotest
+- Swagger
 
 # 트러블 슈팅
 
