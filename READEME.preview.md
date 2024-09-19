@@ -14,6 +14,8 @@ Project fulflix
 
 # 트러블 슈팅
 
+# 다이어그램
+
 # 구현 API 통계
 ```kotlin
 Fulflix API Count Summary
